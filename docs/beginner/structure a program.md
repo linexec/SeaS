@@ -1,7 +1,7 @@
 # how to structure a program in SeaS
 ## example:
 ```
-. cfg name "your program name here"
+. cfg pname "your program name here"
 . cfg entryp "main"
 
 & main (
